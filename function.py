@@ -19,6 +19,7 @@ def access_global_function():
    x=10
    print(x)
 access_global_function()
+access_global_function()
 
 
 
