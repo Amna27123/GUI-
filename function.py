@@ -14,3 +14,6 @@ my_function()
 def my_function2():
    x=10
    print(x)
+
+
+print(x)
