@@ -16,4 +16,4 @@ def my_function2():
    print(x)
 
 
-print(x)
+
