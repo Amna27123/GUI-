@@ -14,6 +14,11 @@ my_function()
 def my_function2():
    x=10
    print(x)
+y=20
+def access_global_function():
+   x=10
+   print(x)
+access_global_function()
 
 
 
